@@ -1,0 +1,2 @@
+# Signed channel files: signatures cover exact bytes, so git must never convert them.
+channel/** -text
