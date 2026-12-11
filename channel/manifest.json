@@ -1,27 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.1",
-  "notes": "Bản thử tự cập nhật v0.9.1",
-  "publishedAt": "2026-12-11T13:32:50Z",
+  "version": "1.0.0",
+  "notes": "Bản phát hành đầu tiên của VAMREA Social (Windows)",
+  "publishedAt": "2026-12-11T18:15:40Z",
   "artifacts": [
     {
-      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v0.9.1/socialmgr-windows-amd64.exe",
+      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.0.0/socialmgr-windows-amd64.exe",
       "platform": "windows",
       "arch": "amd64",
       "size": 41377280,
       "digestAlgo": "sha512",
-      "digest": "V29IOQCHsKW4F1UMVtugiyCwuQuMFci5mkItsPfpN7kxpJGvWWFM1RbWsOBIcJDnoqfm2n74ow44wXQG13mLJQ==",
+      "digest": "4IACDI+bNdDNVwrAjNRKYv+1b8O4Nl4AAJbrTYcHbqKMr5Izti7nTahd/aeuPzdptgUCwDzMAdA1Q55pwtRNhg==",
       "signatureAlgo": "ed25519ph",
-      "signature": "Wf05ZCT5UcVGEXYTZKJiO0sZABNxI9xd2DLjCgxlrw7l3hO/1+7JQXmYlX371KIWjqbzBmVXePB5ZD+IE2YiCw=="
-    },
-    {
-      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v0.9.1/socialmgr-darwin-universal.app.zip",
-      "platform": "darwin",
-      "size": 24125968,
-      "digestAlgo": "sha512",
-      "digest": "yDMleZ7eRkMSTLFkdf2jIaipMrff3yK4TxIxpQZnZb5+HPhEhSlonr0Z+jGpage2KLZRNgL76wR6Au0wN9JQqg==",
-      "signatureAlgo": "ed25519ph",
-      "signature": "AqbZ5puq2bp3U7H2PwFFTiIR0prbYVZEhoy5PD4Otga3z/wJyt/jpZ6A5gddTfJemvmZ8Cx6OiLgzr9sFuETCQ=="
+      "signature": "dnkVyp8GchiOSo80hw0fOtyQPKNEIwsBy/vSFbx++dx2GqCj5+WJR3QH3S466LzZVyqhbg9nC/F8qirNTPBiCg=="
     }
   ]
 }
