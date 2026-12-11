@@ -1,0 +1,239 @@
+{
+  "platform": "tiktok",
+  "selectors": {
+    "tt.session.logged_out_select": {
+      "primary": "select[class*=\"SelectFormContainer\"]"
+    },
+    "tt.session.login_username": {
+      "primary": "input[name=\"username\"]"
+    },
+    "tt.nav.more_menu": {
+      "primary": "[data-e2e=\"nav-more-menu\"]",
+      "text": {
+        "en": "More"
+      }
+    },
+    "tt.nav.language_select": {
+      "primary": "[data-e2e=\"language-select\"]"
+    },
+    "tt.home.profile_link": {
+      "primary": "a[data-tt=\"NewHome_UserInfo_a\"]"
+    },
+    "tt.upload.root": {
+      "primary": "#root"
+    },
+    "tt.upload.select_video": {
+      "primary": "[data-e2e=\"select_video_button\"]"
+    },
+    "tt.upload.iframe": {
+      "primary": "iframe[data-tt=\"Upload_index_iframe\"]"
+    },
+    "tt.upload.container": {
+      "primary": "div.upload-container"
+    },
+    "tt.upload.input": {
+      "primary": "input[type=\"file\"]"
+    },
+    "tt.upload.select_file_retry": {
+      "primary": "button[aria-label=\"Select file\"]"
+    },
+    "tt.upload.processed": {
+      "primary": "div[class*=\"resolution-label-text\"]"
+    },
+    "tt.upload.finished": {
+      "primary": "div[class*=\"btn-cancel\"]"
+    },
+    "tt.cookie_banner": {
+      "primary": "tiktok-cookie-banner"
+    },
+    "tt.composer.caption": {
+      "primary": "div.public-DraftEditor-content",
+      "fallbacks": [
+        "div[contenteditable=\"true\"]"
+      ]
+    },
+    "tt.composer.mention_box": {
+      "primary": "div[class*=\"mention-list-popover\"]"
+    },
+    "tt.composer.visibility": {
+      "primary": "button[role=\"combobox\"]",
+      "regex": {
+        "vi": "(?i)^(Everyone|Friends|Only you|Mọi người|Bạn bè|Chỉ mình tôi)$",
+        "en": "(?i)^(Everyone|Friends|Only you|Mọi người|Bạn bè|Chỉ mình tôi)$"
+      }
+    },
+    "tt.composer.visibility_option_public": {
+      "primary": "[role=\"option\"]",
+      "regex": {
+        "vi": "(?i)^(Mọi người|Công khai|Everyone|Public)$",
+        "en": "(?i)^(Everyone|Public)$"
+      }
+    },
+    "tt.composer.visibility_option_friends": {
+      "primary": "[role=\"option\"]",
+      "regex": {
+        "vi": "(?is)^(Bạn bè|Friends)(\\s|$)",
+        "en": "(?is)^Friends(\\s|$)"
+      }
+    },
+    "tt.composer.visibility_option_private": {
+      "primary": "[role=\"option\"]",
+      "regex": {
+        "vi": "(?i)^(Chỉ mình tôi|Riêng tư|Only you|Only me|Private)$",
+        "en": "(?i)^(Only you|Only me|Private)$"
+      }
+    },
+    "tt.composer.show_more": {
+      "primary": "[class*=\"more-btn\"]",
+      "regex": {
+        "vi": "(?i)^(Hiển thị thêm|Xem thêm|Show more)$",
+        "en": "(?i)^Show more$"
+      }
+    },
+    "tt.composer.ai_label_switch": {
+      "primary": "[data-e2e*=\"aigc\"] [aria-checked]"
+    },
+    "tt.composer.ai_label_checked": {
+      "primary": "[data-e2e*=\"aigc\"] input[role=\"switch\"]:checked"
+    },
+    "tt.composer.ai_label_unchecked": {
+      "primary": "[data-e2e*=\"aigc\"] input[role=\"switch\"]:not(:checked)"
+    },
+    "tt.composer.publish": {
+      "primary": "button[data-e2e=\"post_video_button\"]",
+      "fallbacks": [
+        "div.button-group button",
+        "div.btn-post"
+      ],
+      "regex": {
+        "vi": "(?i)^(Đăng|Post)$",
+        "en": "(?i)^Post$"
+      }
+    },
+    "tt.publish.success_modal": {
+      "primary": "div.common-modal-confirm-modal"
+    },
+    "tt.schedule.switch": {
+      "primary": "#tux-1"
+    },
+    "tt.schedule.picker_inputs": {
+      "primary": "div.scheduled-picker div.TUXInputBox"
+    },
+    "tt.schedule.date_picker": {
+      "primary": "div[class*=\"date-picker-input\"]"
+    },
+    "tt.schedule.calendar": {
+      "primary": "div[class*=\"calendar-wrapper\"]"
+    },
+    "tt.schedule.calendar_month": {
+      "primary": "span[class*=\"month-title\"]"
+    },
+    "tt.schedule.calendar_arrows": {
+      "primary": "span[class*=\"arrow\"]"
+    },
+    "tt.schedule.calendar_valid_days": {
+      "primary": "div.calendar-wrapper span.day.valid"
+    },
+    "tt.schedule.time_picker": {
+      "primary": "div[class*=\"time-picker-input\"]"
+    },
+    "tt.schedule.hours": {
+      "primary": "span[class*=\"tiktok-timepicker-left\"]"
+    },
+    "tt.schedule.minutes": {
+      "primary": "span[class*=\"tiktok-timepicker-right\"]"
+    },
+    "tt.content.post_table": {
+      "primary": "div[data-tt=\"components_PostTable_Container\"]"
+    },
+    "tt.content.post_link": {
+      "primary": "div[data-tt=\"components_PostTable_Container\"] div[data-tt=\"components_PostInfoCell_Container\"] a"
+    },
+    "tt.content.empty": {
+      "primary": "[data-tt=\"components_NoVideos_TUXButton\"]"
+    },
+    "tt.content.row": {
+      "primary": "div[data-tt=\"components_PostTable_Absolute\"] div[data-tt=\"components_RowLayout_FlexRow\"]",
+      "fallbacks": [
+        "div[data-tt=\"components_PostTable_Container\"] div[data-tt=\"components_RowLayout_FlexRow\"]:has(div[data-tt=\"components_PostInfoCell_Container\"])"
+      ]
+    },
+    "tt.content.row_caption": {
+      "primary": "div[data-tt=\"components_PostInfoCell_Container\"]"
+    },
+    "tt.content.row_open": {
+      "primary": "div[data-tt=\"components_ActionCell_FlexRow_6\"] div[data-tt=\"components_ActionCell_Container\"]:has(span[data-icon=\"Comments\"]), div[data-tt=\"components_ActionCell_FlexRow_6\"] div[data-tt=\"components_ActionCell_Container\"]:has(span[data-icon=\"ChartRise\"])"
+    },
+    "tt.comment_page.post_info": {
+      "primary": "div[data-tt=\"components_PostInfo_FlexRow\"]"
+    },
+    "tt.comment_page.post_caption": {
+      "primary": "div[data-tt=\"components_PostInfo_FlexColumn\"] span[data-tt=\"components_PostInfo_TUXText\"]"
+    },
+    "tt.comment_page.metric_views": {
+      "primary": "div[data-tt=\"components_PostInfo_FlexRow_13\"]:has(svg[data-tt=\"components_PostInfo_IconPlayFill\"]) span[data-tt=\"components_PostInfo_TUXText_15\"]"
+    },
+    "tt.comment_page.metric_likes": {
+      "primary": "div[data-tt=\"components_PostInfo_FlexRow_13\"]:has(svg[data-tt=\"components_PostInfo_Icon3ptHeartFilled\"]) span[data-tt=\"components_PostInfo_TUXText_15\"]"
+    },
+    "tt.comment_page.metric_comments": {
+      "primary": "div[data-tt=\"components_PostInfo_FlexRow_13\"]:has(svg[data-tt=\"components_PostInfo_IconNCommentFill\"]) span[data-tt=\"components_PostInfo_TUXText_15\"]"
+    },
+    "tt.comment_page.item": {
+      "primary": "div[data-tt=\"components_CommentListCells_Container\"]",
+      "fallbacks": [
+        "div[data-tt=\"components_CommentCell_FlexColumn\"]"
+      ]
+    },
+    "tt.comment_page.reply_btn": {
+      "primary": "button[data-tt=\"components_CommentActions_TUXTextButton\"]:has(svg[data-tt=\"components_CommentActions_IconBubbleEllipsisRight\"])",
+      "fallbacks": [
+        "div[data-tt=\"components_MessageCell_Container\"] span[data-tt=\"components_MessageCell_TUXText\"]"
+      ],
+      "regex": {
+        "vi": "(?i)^(Trả lời|Reply)$",
+        "en": "(?i)^Reply$"
+      }
+    },
+    "tt.comment_page.reply_input": {
+      "primary": "div[data-tt=\"components_CommentListCells_Container\"] textarea#comment-input, div[data-tt=\"components_CommentCell_FlexColumn\"] textarea#comment-input",
+      "fallbacks": [
+        "textarea#comment-input"
+      ]
+    },
+    "tt.comment_page.reply_submit": {
+      "primary": "div[data-tt=\"components_CommentListCells_Container\"] button[data-e2e=\"comment-post\"], div[data-tt=\"components_CommentInputEditor_FlexRow\"] button[data-e2e=\"comment-post\"]",
+      "fallbacks": [
+        "div[data-tt=\"components_CommentListCells_Container\"] button[type=\"submit\"]"
+      ],
+      "regex": {
+        "vi": "(?i)^(Đăng|Post)$",
+        "en": "(?i)^Post$"
+      }
+    },
+    "tt.composer.dismiss_content_check": {
+      "primary": "[role=\"dialog\"] button",
+      "regex": {
+        "vi": "(?i)^(Cancel|Hủy)$",
+        "en": "(?i)^Cancel$"
+      }
+    },
+    "tt.composer.dismiss_tooltip": {
+      "primary": "[class*=\"tooltip\"] button, [class*=\"tooltip\"] [role=\"button\"]",
+      "regex": {
+        "vi": "(?i)^(Got it|Đã hiểu)$",
+        "en": "(?i)^Got it$"
+      }
+    }
+  },
+  "params": {
+    "tt.wait.upload": {
+      "kind": "timeout_ms",
+      "int": 120000
+    },
+    "tt.wait.default": {
+      "kind": "timeout_ms",
+      "int": 30000
+    }
+  }
+}

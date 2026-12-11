@@ -1,0 +1,80 @@
+{
+  "platform": "facebook",
+  "selectors": {
+    "fb.session.login_email": {"primary": "input[name=\"email\"]"},
+    "fb.home.media_input": {"primary": "input[type=\"file\"][accept*=\"image/\"][accept*=\"video/\"]"},
+    "fb.composer.caption": {"primary": "[role=\"dialog\"][aria-modal=\"true\"] [contenteditable=\"true\"][role=\"textbox\"]"},
+    "fb.composer.form": {"primary": "[role=\"dialog\"][aria-modal=\"true\"] form"},
+    "fb.composer.upload_error": {"primary": "[role=\"dialog\"] [role=\"alert\"]"},
+    "fb.biz.nav_home": {"primary": "a[href*=\"/latest/home\"]"},
+    "fb.biz.guidance_close": {"primary": "[data-surface$=\"lib:GeoGuidanceCard\"] [role=\"button\"]:not([aria-label])"},
+    "fb.biz.publish_location": {"primary": "[data-surface$=\"bizweb_create_post:left_panel\"] [role=\"combobox\"][aria-haspopup=\"listbox\"]:has(img[alt=\"Facebook\"])"},
+    "fb.biz.media_area": {"primary": "[data-surface$=\"lib:bizweb_create_post:media\"]"},
+    "fb.biz.media_entry": {"primary": "[data-surface$=\"lib:bizweb_create_post:media\"] [role=\"button\"]", "fallbacks": ["[data-surface$=\"lib:bizweb_create_post:media\"] button"]},
+    "fb.biz.caption": {"primary": "[contenteditable=\"true\"]"},
+    "fb.biz.post_footer_actions": {"primary": "[data-surface$=\"lib:bizweb_create_post:footer\"] [role=\"button\"]"},
+    "fb.biz.schedule_switch": {"primary": "[data-surface$=\"lib:bizweb_create_post:publishing_options\"] input[role=\"switch\"]"},
+    "fb.biz.reel_wizard": {"primary": "[data-surface$=\"lib:bizweb_create_reel\"]"},
+    "fb.biz.reel_title": {"primary": "[data-surface$=\"bizweb_create_reel:left_panel\"] input[type=\"text\"]:not([role])"},
+    "fb.biz.reel_steps": {"primary": "[data-surface$=\"lib:bizweb_create_reel\"] [role=\"button\"][aria-labelledby]:not([aria-haspopup])"},
+    "fb.biz.reel_footer_actions": {"primary": "[data-surface$=\"bizweb_create_reel:footer\"] [role=\"button\"]:not([aria-label])"},
+    "fb.biz.reel_story_switch": {"primary": "[data-surface$=\"bizweb_create_reel:left_panel\"] input[role=\"switch\"]"},
+    "fb.biz.done_dialog": {"primary": "[role=\"dialog\"][aria-labelledby][tabindex=\"-1\"]"},
+    "fb.biz.done_dialog_link": {"primary": "[role=\"dialog\"][aria-labelledby][tabindex=\"-1\"] a[href]"},
+    "fb.biz.posts_title_cell": {"primary": "[role=\"gridcell\"][data-surface$=\":TITLE\"]"},
+    "fb.biz.feed_article": {"primary": "[role=\"article\"]"},
+    "fb.biz.posts_search": {"primary": "input[placeholder*=\"ID\"]"},
+    "fb.biz.posts_row": {"primary": "[role=\"row\"]:has([role=\"gridcell\"])"},
+    "fb.biz.posts_views": {"primary": "[role=\"gridcell\"][data-surface$=\":VIEWS\"]"},
+    "fb.biz.posts_reactions": {"primary": "[role=\"gridcell\"][data-surface*=\"REACT\" i]"},
+    "fb.biz.posts_comments": {"primary": "[role=\"gridcell\"][data-surface*=\"COMMENT\" i]"},
+    "fb.biz.comment_reply_btn": {
+      "primary": "[role=\"button\"]:not([aria-label])",
+      "text": {"vi": "Trả lời", "en": "Reply"}
+    },
+    "fb.biz.reply_box": {
+      "primary": "[role=\"textbox\"][contenteditable=\"true\"][aria-label^=\"Trả lời với vai trò \"]",
+      "fallbacks": ["[role=\"textbox\"][contenteditable=\"true\"][aria-label^=\"Reply as \"]"],
+      "regex": {"vi": "^Trả lời với vai trò (.+)$", "en": "^Reply as (.+)$"}
+    },
+    "fb.biz.reply_submit": {
+      "primary": "form:has([role=\"textbox\"][aria-label^=\"Trả lời với vai trò \"]) [role=\"button\"][aria-label]",
+      "fallbacks": ["form:has([role=\"textbox\"][aria-label^=\"Reply as \"]) [role=\"button\"][aria-label]"],
+      "text": {"vi": "Đăng bình luận", "en": "Comment"}
+    },
+    "fb.biz.insights_menu": {"primary": "[data-surface$=\"BizWebObjectinsightsHeaderActionDropdown\"] [aria-haspopup=\"menu\"]"},
+    "fb.page.asset_link": {"primary": "a[href*=\"asset_id=\"]"},
+    "fb.biz.reel_publish_location": {
+      "primary": "[data-surface$=\"bizweb_create_reel:left_panel\"] [role=\"combobox\"][aria-haspopup=\"listbox\"]:has(img[alt=\"Facebook\"])",
+      "fallbacks": ["[data-surface$=\"lib:bizweb_create_reel\"] [role=\"combobox\"]:has(img[alt=\"Facebook\"])"]
+    },
+    "fb.biz.reel_add_video": {
+      "primary": "[data-surface$=\"bizweb_create_reel:left_panel\"] [role=\"button\"]",
+      "fallbacks": ["[data-surface$=\"lib:bizweb_create_reel\"] [role=\"button\"]"],
+      "text": {"vi": "Thêm video", "en": "Add video"}
+    },
+    "fb.biz.reel_file_input": {
+      "primary": "input[type=\"file\"][accept*=\"video\"]",
+      "fallbacks": ["input[type=\"file\"]"]
+    },
+    "fb.biz.reel_caption": {
+      "primary": "[data-surface$=\"lib:bizweb_create_reel\"] [contenteditable=\"true\"]",
+      "fallbacks": ["[contenteditable=\"true\"]"]
+    },
+    "fb.biz.reel_step_current": {
+      "primary": "[data-surface$=\"lib:bizweb_create_reel\"] [aria-current=\"step\"]"
+    },
+    "fb.biz.reel_next": {
+      "primary": "[data-surface$=\"bizweb_create_reel:footer\"] [role=\"button\"]:not([aria-label])",
+      "text": {"vi": "Tiếp", "en": "Next"}
+    },
+    "fb.biz.reel_publish": {
+      "primary": "[data-surface$=\"bizweb_create_reel:footer\"] [role=\"button\"]:not([aria-label])",
+      "regex": {"vi": "^(Chia sẻ|Đăng)$", "en": "^(Share|Publish)$"}
+    }
+  },
+  "params": {
+    "fb.wait.upload": {"kind": "timeout_ms", "int": 120000},
+    "fb.wait.default": {"kind": "timeout_ms", "int": 30000}
+  }
+}
