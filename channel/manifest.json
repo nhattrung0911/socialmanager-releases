@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
-  "notes": "Bản phát hành đầu tiên của VAMREA Social (Windows)",
-  "publishedAt": "2026-12-11T18:15:40Z",
+  "version": "1.1.0",
+  "notes": "Thư mục tự tạo nháp, đa nhà cung cấp AI, đăng ngay/hàng loạt, lọc bài và tự dọn file sau đăng",
+  "publishedAt": "2026-12-18T09:33:29Z",
   "artifacts": [
     {
-      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.0.0/socialmgr-windows-amd64.exe",
+      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.1.0/socialmgr-windows-amd64.exe",
       "platform": "windows",
       "arch": "amd64",
-      "size": 41377280,
+      "size": 41659392,
       "digestAlgo": "sha512",
-      "digest": "4IACDI+bNdDNVwrAjNRKYv+1b8O4Nl4AAJbrTYcHbqKMr5Izti7nTahd/aeuPzdptgUCwDzMAdA1Q55pwtRNhg==",
+      "digest": "AEoM8xo8z/K9Mg0Yj56LZqh887YuMRfpv3eXCLQimd+xublnMuwGtdUJSY3ryWSm80vQeymJpdhg1TKwzY+Nsw==",
       "signatureAlgo": "ed25519ph",
-      "signature": "dnkVyp8GchiOSo80hw0fOtyQPKNEIwsBy/vSFbx++dx2GqCj5+WJR3QH3S466LzZVyqhbg9nC/F8qirNTPBiCg=="
+      "signature": "60L5lVLM55EojZLDES7JX5F+0X8b9WWAEnCHZVGk3M0zD+MChzwPIu9auOgQ06Vr0GE67/9Jm0+fzipLf1WzDQ=="
     }
   ]
 }
