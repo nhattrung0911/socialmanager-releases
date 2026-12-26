@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
-  "notes": "Thư mục tự tạo nháp, đa nhà cung cấp AI, đăng ngay/hàng loạt, lọc bài và tự dọn file sau đăng",
-  "publishedAt": "2026-12-18T09:33:29Z",
+  "version": "1.3.0",
+  "notes": "Đăng đa kênh theo nhóm, bình luận hàng loạt, tự khởi động/chống ngủ, sao lưu DB, tải FFmpeg và ổn định AI/đăng bài",
+  "publishedAt": "2026-12-26T08:47:31Z",
   "artifacts": [
     {
-      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.1.0/socialmgr-windows-amd64.exe",
+      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.3.0/socialmgr-windows-amd64.exe",
       "platform": "windows",
       "arch": "amd64",
-      "size": 41659392,
+      "size": 41971200,
       "digestAlgo": "sha512",
-      "digest": "AEoM8xo8z/K9Mg0Yj56LZqh887YuMRfpv3eXCLQimd+xublnMuwGtdUJSY3ryWSm80vQeymJpdhg1TKwzY+Nsw==",
+      "digest": "ZMstS74R5TNkW3D+9RIYn9weEWUeARsojG3ysmkVHYwFqlFyHA5Xb67ThrM5OnVxuRSp6QrNfNyYL9l7bzXlYg==",
       "signatureAlgo": "ed25519ph",
-      "signature": "60L5lVLM55EojZLDES7JX5F+0X8b9WWAEnCHZVGk3M0zD+MChzwPIu9auOgQ06Vr0GE67/9Jm0+fzipLf1WzDQ=="
+      "signature": "+tHkWiMHQUIwwChjE1T++Vf+Dm70U6Ch9hnxF9hhLdC4flpTXpLw+YR40pRlq1jv8aq78T009CiPpKZcI3ICDQ=="
     }
   ]
 }
