@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.0",
-  "notes": "Đăng đa kênh theo nhóm, bình luận hàng loạt, tự khởi động/chống ngủ, sao lưu DB, tải FFmpeg và ổn định AI/đăng bài",
-  "publishedAt": "2026-12-26T08:47:31Z",
+  "version": "1.4.0",
+  "notes": "Mẫu gõ tắt /, chia sẻ Reel lên Tin Facebook, đăng ảnh/album (1–10 ảnh) và bài chỉ chữ",
+  "publishedAt": "2026-12-26T12:04:20Z",
   "artifacts": [
     {
-      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.3.0/socialmgr-windows-amd64.exe",
+      "url": "https://github.com/nhattrung0911/socialmanager-releases/releases/download/v1.4.0/socialmgr-windows-amd64.exe",
       "platform": "windows",
       "arch": "amd64",
-      "size": 41971200,
+      "size": 42122752,
       "digestAlgo": "sha512",
-      "digest": "ZMstS74R5TNkW3D+9RIYn9weEWUeARsojG3ysmkVHYwFqlFyHA5Xb67ThrM5OnVxuRSp6QrNfNyYL9l7bzXlYg==",
+      "digest": "8xD8AHKwM7cLpq7CCnruYi7BSGh2efEasmGiKvhIQ0wtO/wPiknr4s/iOo+Qj5irOtHKzt50GUT4XGBSiO3n8w==",
       "signatureAlgo": "ed25519ph",
-      "signature": "+tHkWiMHQUIwwChjE1T++Vf+Dm70U6Ch9hnxF9hhLdC4flpTXpLw+YR40pRlq1jv8aq78T009CiPpKZcI3ICDQ=="
+      "signature": "ecHCVnfJscGFNqvELZbL0J/R67fCiAm02s8YMiQpgl+M5C0we18lANjPN2u8FJUzayOJ0/BQm0OCxlo2K3VHAA=="
     }
   ]
 }
